@@ -6,12 +6,15 @@ import {
   updateQuantity as updateQuantityAction,
   clearCart as clearCartAction,
   setItems,
+  replaceItemId,
 } from '@/store/slices/cartSlice'
 import { setCartError } from '@/store/slices/uiSlice'
-import { cartService } from '@/services/cartService'
+import { cartService, CartRequestError } from '@/services/cartService'
 import { generateId } from '@/utils/id'
 import { getErrorMessage } from '@/utils/error'
 import type { Product } from '@/types'
+
+const isMissing = (e: unknown) => e instanceof CartRequestError && e.status === 404
 
 export function useCart() {
   const dispatch = useAppDispatch()
@@ -37,7 +40,10 @@ export function useCart() {
         if (existing) {
           await cartService.updateQuantity(existing.id, newQty)
         } else {
-          await cartService.add({ id: cartId, productId: product.id, variantId, quantity: newQty })
+          const created = await cartService.add({ id: cartId, productId: product.id, variantId, quantity: newQty })
+          if (created.id !== cartId) {
+            dispatch(replaceItemId({ oldId: cartId, newId: created.id }))
+          }
         }
       } catch (e) {
         dispatch(setItems(snapshot))
@@ -55,6 +61,7 @@ export function useCart() {
       try {
         await cartService.remove(id)
       } catch (e) {
+        if (isMissing(e)) return
         dispatch(setItems(snapshot))
         dispatch(setCartError(getErrorMessage(e, "Couldn't remove item. Restored.")))
       }
@@ -65,15 +72,28 @@ export function useCart() {
   const updateQty = useCallback(
     async (id: string, quantity: number, maxStock: number) => {
       const snapshot = items
+      const item = items.find((i) => i.id === id)
       dispatch(updateQuantityAction({ id, quantity, maxStock }))
       dispatch(setCartError(null))
+
+      const clamped = Math.min(quantity, maxStock)
+
       try {
         if (quantity <= 0) {
           await cartService.remove(id)
         } else {
-          await cartService.updateQuantity(id, Math.min(quantity, maxStock))
+          try {
+            await cartService.updateQuantity(id, clamped)
+          } catch (e) {
+            if (isMissing(e) && item) {
+              await cartService.add({ id: item.id, productId: item.productId, variantId: item.variantId, quantity: clamped })
+            } else {
+              throw e
+            }
+          }
         }
       } catch (e) {
+        if (isMissing(e)) return
         dispatch(setItems(snapshot))
         dispatch(setCartError(getErrorMessage(e, "Couldn't update quantity. Reverted.")))
       }

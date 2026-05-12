@@ -35,8 +35,9 @@ async function request(input: string, init?: RequestInit) {
 }
 
 export const cartService = {
-  add(item: CartItem) {
-    return request(BASE, { method: 'POST', body: JSON.stringify(item) })
+  async add(item: CartItem): Promise<CartItem> {
+    const response = await request(BASE, { method: 'POST', body: JSON.stringify(item) })
+    return (await response.json()) as CartItem
   },
   updateQuantity(id: string, quantity: number) {
     return request(`${BASE}/${id}`, { method: 'PATCH', body: JSON.stringify({ quantity }) })

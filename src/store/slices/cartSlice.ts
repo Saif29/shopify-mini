@@ -70,7 +70,15 @@ export const cartSlice = createSlice({
       state.items = []
       saveToStorage([])
     },
+    replaceItemId(state, action: PayloadAction<{ oldId: string; newId: string }>) {
+      const { oldId, newId } = action.payload
+      const item = state.items.find((i) => i.id === oldId)
+      if (item) {
+        item.id = newId
+        saveToStorage(state.items)
+      }
+    },
   },
 })
 
-export const { addToCart, removeFromCart, updateQuantity, clearCart, setItems } = cartSlice.actions
+export const { addToCart, removeFromCart, updateQuantity, clearCart, setItems, replaceItemId } = cartSlice.actions
