@@ -1,0 +1,2456 @@
+{
+  "products": [
+    {
+      "id": "prod_1",
+      "title": "Basic T-Shirt",
+      "description": "Premium cotton t-shirt, breathable and comfortable for everyday wear.",
+      "category": "Clothing",
+      "basePrice": 25,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_1",
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "id": "vt_2",
+          "name": "Color",
+          "values": [
+            "White",
+            "Black",
+            "Red"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_1",
+          "sku": "TSHIRT-S-WHITE",
+          "options": {
+            "Size": "S",
+            "Color": "White"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_2",
+          "sku": "TSHIRT-S-BLACK",
+          "options": {
+            "Size": "S",
+            "Color": "Black"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_3",
+          "sku": "TSHIRT-S-RED",
+          "options": {
+            "Size": "S",
+            "Color": "Red"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_4",
+          "sku": "TSHIRT-M-WHITE",
+          "options": {
+            "Size": "M",
+            "Color": "White"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_5",
+          "sku": "TSHIRT-M-BLACK",
+          "options": {
+            "Size": "M",
+            "Color": "Black"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_6",
+          "sku": "TSHIRT-M-RED",
+          "options": {
+            "Size": "M",
+            "Color": "Red"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        },
+        {
+          "id": "var_7",
+          "sku": "TSHIRT-L-WHITE",
+          "options": {
+            "Size": "L",
+            "Color": "White"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_8",
+          "sku": "TSHIRT-L-BLACK",
+          "options": {
+            "Size": "L",
+            "Color": "Black"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_9",
+          "sku": "TSHIRT-L-RED",
+          "options": {
+            "Size": "L",
+            "Color": "Red"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_10",
+          "sku": "TSHIRT-XL-WHITE",
+          "options": {
+            "Size": "XL",
+            "Color": "White"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_11",
+          "sku": "TSHIRT-XL-BLACK",
+          "options": {
+            "Size": "XL",
+            "Color": "Black"
+          },
+          "stock": 2,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_12",
+          "sku": "TSHIRT-XL-RED",
+          "options": {
+            "Size": "XL",
+            "Color": "Red"
+          },
+          "stock": 9,
+          "priceOverride": 28,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_2",
+      "title": "Running Sneakers",
+      "description": "Lightweight running shoes with superior grip and cushioning for long-distance comfort.",
+      "category": "Footwear",
+      "basePrice": 89,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_3",
+          "name": "Size",
+          "values": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "id": "vt_4",
+          "name": "Color",
+          "values": [
+            "Blue",
+            "Grey"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_13",
+          "sku": "SHOE-7-BLUE",
+          "options": {
+            "Size": "7",
+            "Color": "Blue"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_14",
+          "sku": "SHOE-7-GREY",
+          "options": {
+            "Size": "7",
+            "Color": "Grey"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_15",
+          "sku": "SHOE-8-BLUE",
+          "options": {
+            "Size": "8",
+            "Color": "Blue"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_16",
+          "sku": "SHOE-8-GREY",
+          "options": {
+            "Size": "8",
+            "Color": "Grey"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_17",
+          "sku": "SHOE-9-BLUE",
+          "options": {
+            "Size": "9",
+            "Color": "Blue"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_18",
+          "sku": "SHOE-9-GREY",
+          "options": {
+            "Size": "9",
+            "Color": "Grey"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        },
+        {
+          "id": "var_19",
+          "sku": "SHOE-10-BLUE",
+          "options": {
+            "Size": "10",
+            "Color": "Blue"
+          },
+          "stock": 2,
+          "priceOverride": 95,
+          "enabled": true
+        },
+        {
+          "id": "var_20",
+          "sku": "SHOE-10-GREY",
+          "options": {
+            "Size": "10",
+            "Color": "Grey"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_21",
+          "sku": "SHOE-11-BLUE",
+          "options": {
+            "Size": "11",
+            "Color": "Blue"
+          },
+          "stock": 1,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_22",
+          "sku": "SHOE-11-GREY",
+          "options": {
+            "Size": "11",
+            "Color": "Grey"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_3",
+      "title": "Leather Wallet",
+      "description": "Slim genuine leather bifold wallet with RFID blocking and multiple card slots.",
+      "category": "Accessories",
+      "basePrice": 45,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_5",
+          "name": "Color",
+          "values": [
+            "Brown",
+            "Black",
+            "Tan"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_23",
+          "sku": "WALLET-BROWN",
+          "options": {
+            "Color": "Brown"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_24",
+          "sku": "WALLET-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 18,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_25",
+          "sku": "WALLET-TAN",
+          "options": {
+            "Color": "Tan"
+          },
+          "stock": 12,
+          "priceOverride": 48,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_4",
+      "title": "Wireless Headphones",
+      "description": "Over-ear Bluetooth headphones with active noise cancellation and 30-hour battery life.",
+      "category": "Electronics",
+      "basePrice": 149,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_6",
+          "name": "Color",
+          "values": [
+            "Black",
+            "White",
+            "Silver"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_26",
+          "sku": "HEADPHONE-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_27",
+          "sku": "HEADPHONE-WHITE",
+          "options": {
+            "Color": "White"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_28",
+          "sku": "HEADPHONE-SILVER",
+          "options": {
+            "Color": "Silver"
+          },
+          "stock": 4,
+          "priceOverride": 159,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_5",
+      "title": "Denim Jacket",
+      "description": "Classic denim jacket with a relaxed fit, perfect for layering in any season.",
+      "category": "Clothing",
+      "basePrice": 65,
+      "status": "inactive",
+      "images": [
+        "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_7",
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        },
+        {
+          "id": "vt_8",
+          "name": "Wash",
+          "values": [
+            "Light",
+            "Dark"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_29",
+          "sku": "DENIM-S-LIGHT",
+          "options": {
+            "Size": "S",
+            "Wash": "Light"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_30",
+          "sku": "DENIM-S-DARK",
+          "options": {
+            "Size": "S",
+            "Wash": "Dark"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_31",
+          "sku": "DENIM-M-LIGHT",
+          "options": {
+            "Size": "M",
+            "Wash": "Light"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_32",
+          "sku": "DENIM-M-DARK",
+          "options": {
+            "Size": "M",
+            "Wash": "Dark"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_33",
+          "sku": "DENIM-L-LIGHT",
+          "options": {
+            "Size": "L",
+            "Wash": "Light"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_34",
+          "sku": "DENIM-L-DARK",
+          "options": {
+            "Size": "L",
+            "Wash": "Dark"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "prod_6",
+      "title": "Polo Shirt",
+      "description": "Classic piqué polo shirt with a slim fit. Comfortable enough for weekends, polished enough for casual Fridays.",
+      "category": "Clothing",
+      "basePrice": 45,
+      "status": "active",
+      "images": [
+        "https://res.cloudinary.com/dwl1sojec/image/upload/v1778571980/hg2ahgyznqqw88hdheqi.png"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_9",
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "id": "vt_10",
+          "name": "Color",
+          "values": [
+            "Navy",
+            "White",
+            "Forest Green"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_35",
+          "sku": "POLO-S-NAVY",
+          "options": {
+            "Size": "S",
+            "Color": "Navy"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_36",
+          "sku": "POLO-S-WHITE",
+          "options": {
+            "Size": "S",
+            "Color": "White"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_37",
+          "sku": "POLO-S-GREEN",
+          "options": {
+            "Size": "S",
+            "Color": "Forest Green"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_38",
+          "sku": "POLO-M-NAVY",
+          "options": {
+            "Size": "M",
+            "Color": "Navy"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_39",
+          "sku": "POLO-M-WHITE",
+          "options": {
+            "Size": "M",
+            "Color": "White"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_40",
+          "sku": "POLO-M-GREEN",
+          "options": {
+            "Size": "M",
+            "Color": "Forest Green"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_41",
+          "sku": "POLO-L-NAVY",
+          "options": {
+            "Size": "L",
+            "Color": "Navy"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_42",
+          "sku": "POLO-L-WHITE",
+          "options": {
+            "Size": "L",
+            "Color": "White"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_43",
+          "sku": "POLO-L-GREEN",
+          "options": {
+            "Size": "L",
+            "Color": "Forest Green"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        },
+        {
+          "id": "var_44",
+          "sku": "POLO-XL-NAVY",
+          "options": {
+            "Size": "XL",
+            "Color": "Navy"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_45",
+          "sku": "POLO-XL-WHITE",
+          "options": {
+            "Size": "XL",
+            "Color": "White"
+          },
+          "stock": 2,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_46",
+          "sku": "POLO-XL-GREEN",
+          "options": {
+            "Size": "XL",
+            "Color": "Forest Green"
+          },
+          "stock": 4,
+          "priceOverride": 48,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_7",
+      "title": "Zip-Up Hoodie",
+      "description": "Heavyweight fleece zip-up hoodie with kangaroo pockets and adjustable drawcord.",
+      "category": "Clothing",
+      "basePrice": 55,
+      "status": "active",
+      "images": [
+        "https://res.cloudinary.com/dwl1sojec/image/upload/v1778571814/ai5t7i5q1llcmlejeqcc.png"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_11",
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "id": "vt_12",
+          "name": "Color",
+          "values": [
+            "Charcoal",
+            "Black",
+            "Navy"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_47",
+          "sku": "HOODIE-S-CHARCOAL",
+          "options": {
+            "Size": "S",
+            "Color": "Charcoal"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_48",
+          "sku": "HOODIE-S-BLACK",
+          "options": {
+            "Size": "S",
+            "Color": "Black"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_49",
+          "sku": "HOODIE-S-NAVY",
+          "options": {
+            "Size": "S",
+            "Color": "Navy"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_50",
+          "sku": "HOODIE-M-CHARCOAL",
+          "options": {
+            "Size": "M",
+            "Color": "Charcoal"
+          },
+          "stock": 14,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_51",
+          "sku": "HOODIE-M-BLACK",
+          "options": {
+            "Size": "M",
+            "Color": "Black"
+          },
+          "stock": 11,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_52",
+          "sku": "HOODIE-M-NAVY",
+          "options": {
+            "Size": "M",
+            "Color": "Navy"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_53",
+          "sku": "HOODIE-L-CHARCOAL",
+          "options": {
+            "Size": "L",
+            "Color": "Charcoal"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_54",
+          "sku": "HOODIE-L-BLACK",
+          "options": {
+            "Size": "L",
+            "Color": "Black"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_55",
+          "sku": "HOODIE-L-NAVY",
+          "options": {
+            "Size": "L",
+            "Color": "Navy"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_56",
+          "sku": "HOODIE-XL-CHARCOAL",
+          "options": {
+            "Size": "XL",
+            "Color": "Charcoal"
+          },
+          "stock": 2,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_57",
+          "sku": "HOODIE-XL-BLACK",
+          "options": {
+            "Size": "XL",
+            "Color": "Black"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_58",
+          "sku": "HOODIE-XL-NAVY",
+          "options": {
+            "Size": "XL",
+            "Color": "Navy"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "prod_8",
+      "title": "Slim Chino Pants",
+      "description": "Stretch cotton chinos with a tapered leg. Versatile enough to go from desk to dinner.",
+      "category": "Clothing",
+      "basePrice": 60,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_13",
+          "name": "Waist",
+          "values": [
+            "30\"",
+            "32\"",
+            "34\"",
+            "36\""
+          ]
+        },
+        {
+          "id": "vt_14",
+          "name": "Color",
+          "values": [
+            "Khaki",
+            "Navy",
+            "Olive"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_59",
+          "sku": "CHINO-30-KHAKI",
+          "options": {
+            "Waist": "30\"",
+            "Color": "Khaki"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_60",
+          "sku": "CHINO-30-NAVY",
+          "options": {
+            "Waist": "30\"",
+            "Color": "Navy"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_61",
+          "sku": "CHINO-30-OLIVE",
+          "options": {
+            "Waist": "30\"",
+            "Color": "Olive"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_62",
+          "sku": "CHINO-32-KHAKI",
+          "options": {
+            "Waist": "32\"",
+            "Color": "Khaki"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_63",
+          "sku": "CHINO-32-NAVY",
+          "options": {
+            "Waist": "32\"",
+            "Color": "Navy"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_64",
+          "sku": "CHINO-32-OLIVE",
+          "options": {
+            "Waist": "32\"",
+            "Color": "Olive"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_65",
+          "sku": "CHINO-34-KHAKI",
+          "options": {
+            "Waist": "34\"",
+            "Color": "Khaki"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_66",
+          "sku": "CHINO-34-NAVY",
+          "options": {
+            "Waist": "34\"",
+            "Color": "Navy"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_67",
+          "sku": "CHINO-34-OLIVE",
+          "options": {
+            "Waist": "34\"",
+            "Color": "Olive"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        },
+        {
+          "id": "var_68",
+          "sku": "CHINO-36-KHAKI",
+          "options": {
+            "Waist": "36\"",
+            "Color": "Khaki"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_69",
+          "sku": "CHINO-36-NAVY",
+          "options": {
+            "Waist": "36\"",
+            "Color": "Navy"
+          },
+          "stock": 2,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_70",
+          "sku": "CHINO-36-OLIVE",
+          "options": {
+            "Waist": "36\"",
+            "Color": "Olive"
+          },
+          "stock": 4,
+          "priceOverride": 64,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_9",
+      "title": "Linen Shirt",
+      "description": "Relaxed-fit linen shirt that keeps you cool in the heat. Slightly wrinkled is the point.",
+      "category": "Clothing",
+      "basePrice": 48,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_15",
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "id": "vt_16",
+          "name": "Color",
+          "values": [
+            "White",
+            "Sky Blue",
+            "Sand"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_71",
+          "sku": "LINEN-S-WHITE",
+          "options": {
+            "Size": "S",
+            "Color": "White"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_72",
+          "sku": "LINEN-S-BLUE",
+          "options": {
+            "Size": "S",
+            "Color": "Sky Blue"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_73",
+          "sku": "LINEN-S-SAND",
+          "options": {
+            "Size": "S",
+            "Color": "Sand"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_74",
+          "sku": "LINEN-M-WHITE",
+          "options": {
+            "Size": "M",
+            "Color": "White"
+          },
+          "stock": 11,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_75",
+          "sku": "LINEN-M-BLUE",
+          "options": {
+            "Size": "M",
+            "Color": "Sky Blue"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_76",
+          "sku": "LINEN-M-SAND",
+          "options": {
+            "Size": "M",
+            "Color": "Sand"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_77",
+          "sku": "LINEN-L-WHITE",
+          "options": {
+            "Size": "L",
+            "Color": "White"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_78",
+          "sku": "LINEN-L-BLUE",
+          "options": {
+            "Size": "L",
+            "Color": "Sky Blue"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_79",
+          "sku": "LINEN-L-SAND",
+          "options": {
+            "Size": "L",
+            "Color": "Sand"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_80",
+          "sku": "LINEN-XL-WHITE",
+          "options": {
+            "Size": "XL",
+            "Color": "White"
+          },
+          "stock": 2,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_81",
+          "sku": "LINEN-XL-BLUE",
+          "options": {
+            "Size": "XL",
+            "Color": "Sky Blue"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        },
+        {
+          "id": "var_82",
+          "sku": "LINEN-XL-SAND",
+          "options": {
+            "Size": "XL",
+            "Color": "Sand"
+          },
+          "stock": 5,
+          "priceOverride": 52,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_10",
+      "title": "Leather Belt",
+      "description": "Full-grain leather dress belt with a polished buckle. Built to last and improve with age.",
+      "category": "Accessories",
+      "basePrice": 35,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1624623278313-a930126a11c3?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_17",
+          "name": "Size",
+          "values": [
+            "32\"",
+            "34\"",
+            "36\"",
+            "38\""
+          ]
+        },
+        {
+          "id": "vt_18",
+          "name": "Color",
+          "values": [
+            "Brown",
+            "Black"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_83",
+          "sku": "BELT-32-BROWN",
+          "options": {
+            "Size": "32\"",
+            "Color": "Brown"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_84",
+          "sku": "BELT-32-BLACK",
+          "options": {
+            "Size": "32\"",
+            "Color": "Black"
+          },
+          "stock": 14,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_85",
+          "sku": "BELT-34-BROWN",
+          "options": {
+            "Size": "34\"",
+            "Color": "Brown"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_86",
+          "sku": "BELT-34-BLACK",
+          "options": {
+            "Size": "34\"",
+            "Color": "Black"
+          },
+          "stock": 11,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_87",
+          "sku": "BELT-36-BROWN",
+          "options": {
+            "Size": "36\"",
+            "Color": "Brown"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_88",
+          "sku": "BELT-36-BLACK",
+          "options": {
+            "Size": "36\"",
+            "Color": "Black"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_89",
+          "sku": "BELT-38-BROWN",
+          "options": {
+            "Size": "38\"",
+            "Color": "Brown"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_90",
+          "sku": "BELT-38-BLACK",
+          "options": {
+            "Size": "38\"",
+            "Color": "Black"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_11",
+      "title": "Aviator Sunglasses",
+      "description": "Classic metal-frame aviators with UV400 polarized lenses. Timeless style, serious sun protection.",
+      "category": "Accessories",
+      "basePrice": 79,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_19",
+          "name": "Frame / Lens",
+          "values": [
+            "Gold / Brown",
+            "Silver / Grey",
+            "Black / Green"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_91",
+          "sku": "SUNGLASS-GOLD-BROWN",
+          "options": {
+            "Frame / Lens": "Gold / Brown"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_92",
+          "sku": "SUNGLASS-SILVER-GREY",
+          "options": {
+            "Frame / Lens": "Silver / Grey"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_93",
+          "sku": "SUNGLASS-BLACK-GREEN",
+          "options": {
+            "Frame / Lens": "Black / Green"
+          },
+          "stock": 8,
+          "priceOverride": 85,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_12",
+      "title": "Snapback Cap",
+      "description": "Structured six-panel snapback with flat brim. One size fits most with adjustable snap closure.",
+      "category": "Accessories",
+      "basePrice": 28,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_20",
+          "name": "Color",
+          "values": [
+            "Black",
+            "Navy",
+            "Red",
+            "Olive"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_94",
+          "sku": "CAP-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_95",
+          "sku": "CAP-NAVY",
+          "options": {
+            "Color": "Navy"
+          },
+          "stock": 16,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_96",
+          "sku": "CAP-RED",
+          "options": {
+            "Color": "Red"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_97",
+          "sku": "CAP-OLIVE",
+          "options": {
+            "Color": "Olive"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_13",
+      "title": "Hiking Backpack",
+      "description": "30L daypack with padded back panel, hip belt, hydration sleeve, and multiple organization pockets.",
+      "category": "Accessories",
+      "basePrice": 95,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_21",
+          "name": "Color",
+          "values": [
+            "Black",
+            "Forest Green",
+            "Slate Blue"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_98",
+          "sku": "PACK-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_99",
+          "sku": "PACK-GREEN",
+          "options": {
+            "Color": "Forest Green"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_100",
+          "sku": "PACK-SLATE",
+          "options": {
+            "Color": "Slate Blue"
+          },
+          "stock": 4,
+          "priceOverride": 99,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_14",
+      "title": "Canvas Tote Bag",
+      "description": "Heavy-duty 12oz canvas tote with reinforced handles and a wide base. The only bag you'll ever need.",
+      "category": "Accessories",
+      "basePrice": 22,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_22",
+          "name": "Color",
+          "values": [
+            "Natural",
+            "Black",
+            "Navy"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_101",
+          "sku": "TOTE-NATURAL",
+          "options": {
+            "Color": "Natural"
+          },
+          "stock": 25,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_102",
+          "sku": "TOTE-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_103",
+          "sku": "TOTE-NAVY",
+          "options": {
+            "Color": "Navy"
+          },
+          "stock": 18,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_16",
+      "title": "Wireless Mouse",
+      "description": "Ergonomic wireless mouse with 2.4GHz connection, 18-month battery life, and 1000 DPI precision.",
+      "category": "Electronics",
+      "basePrice": 49,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_25",
+          "name": "Color",
+          "values": [
+            "Black",
+            "White",
+            "Silver"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_108",
+          "sku": "MOUSE-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 14,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_109",
+          "sku": "MOUSE-WHITE",
+          "options": {
+            "Color": "White"
+          },
+          "stock": 11,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_110",
+          "sku": "MOUSE-SILVER",
+          "options": {
+            "Color": "Silver"
+          },
+          "stock": 6,
+          "priceOverride": 54,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_17",
+      "title": "Smartwatch",
+      "description": "Always-on AMOLED display smartwatch with heart rate, SpO2, GPS, and 7-day battery life.",
+      "category": "Electronics",
+      "basePrice": 199,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_26",
+          "name": "Color",
+          "values": [
+            "Midnight",
+            "Silver",
+            "Rose Gold"
+          ]
+        },
+        {
+          "id": "vt_27",
+          "name": "Band Size",
+          "values": [
+            "40mm",
+            "44mm"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_111",
+          "sku": "WATCH-MIDNIGHT-40",
+          "options": {
+            "Color": "Midnight",
+            "Band Size": "40mm"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_112",
+          "sku": "WATCH-MIDNIGHT-44",
+          "options": {
+            "Color": "Midnight",
+            "Band Size": "44mm"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_113",
+          "sku": "WATCH-SILVER-40",
+          "options": {
+            "Color": "Silver",
+            "Band Size": "40mm"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_114",
+          "sku": "WATCH-SILVER-44",
+          "options": {
+            "Color": "Silver",
+            "Band Size": "44mm"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_115",
+          "sku": "WATCH-ROSE-40",
+          "options": {
+            "Color": "Rose Gold",
+            "Band Size": "40mm"
+          },
+          "stock": 7,
+          "priceOverride": 219,
+          "enabled": true
+        },
+        {
+          "id": "var_116",
+          "sku": "WATCH-ROSE-44",
+          "options": {
+            "Color": "Rose Gold",
+            "Band Size": "44mm"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "prod_18",
+      "title": "Silicone Phone Case",
+      "description": "Slim liquid-silicone case with microfiber lining. Drop-tested to 2m. Compatible with wireless charging.",
+      "category": "Electronics",
+      "basePrice": 18,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1601593346740-925612772716?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_28",
+          "name": "Color",
+          "values": [
+            "Clear",
+            "Black",
+            "Navy",
+            "Red"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_117",
+          "sku": "CASE-CLEAR",
+          "options": {
+            "Color": "Clear"
+          },
+          "stock": 30,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_118",
+          "sku": "CASE-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 25,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_119",
+          "sku": "CASE-NAVY",
+          "options": {
+            "Color": "Navy"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_120",
+          "sku": "CASE-RED",
+          "options": {
+            "Color": "Red"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_19",
+      "title": "Yoga Mat",
+      "description": "6mm thick non-slip yoga mat with alignment lines, carrying strap, and moisture-wicking surface.",
+      "category": "Sports",
+      "basePrice": 42,
+      "status": "active",
+      "images": [
+        "https://res.cloudinary.com/dwl1sojec/image/upload/v1778572010/osjpe1b3ci0d7wvbf6up.png"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_29",
+          "name": "Color",
+          "values": [
+            "Purple",
+            "Teal",
+            "Black",
+            "Pink"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_121",
+          "sku": "YOGA-PURPLE",
+          "options": {
+            "Color": "Purple"
+          },
+          "stock": 18,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_122",
+          "sku": "YOGA-TEAL",
+          "options": {
+            "Color": "Teal"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_123",
+          "sku": "YOGA-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 22,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_124",
+          "sku": "YOGA-PINK",
+          "options": {
+            "Color": "Pink"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_20",
+      "title": "Insulated Water Bottle",
+      "description": "Double-wall vacuum insulated stainless steel bottle. Keeps drinks cold 24h, hot 12h. Leakproof lid.",
+      "category": "Sports",
+      "basePrice": 35,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_30",
+          "name": "Size",
+          "values": [
+            "18oz",
+            "24oz",
+            "32oz"
+          ]
+        },
+        {
+          "id": "vt_31",
+          "name": "Color",
+          "values": [
+            "Black",
+            "White",
+            "Forest"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_125",
+          "sku": "BOTTLE-18-BLACK",
+          "options": {
+            "Size": "18oz",
+            "Color": "Black"
+          },
+          "stock": 10,
+          "priceOverride": 30,
+          "enabled": true
+        },
+        {
+          "id": "var_126",
+          "sku": "BOTTLE-18-WHITE",
+          "options": {
+            "Size": "18oz",
+            "Color": "White"
+          },
+          "stock": 8,
+          "priceOverride": 30,
+          "enabled": true
+        },
+        {
+          "id": "var_127",
+          "sku": "BOTTLE-18-FOREST",
+          "options": {
+            "Size": "18oz",
+            "Color": "Forest"
+          },
+          "stock": 6,
+          "priceOverride": 30,
+          "enabled": true
+        },
+        {
+          "id": "var_128",
+          "sku": "BOTTLE-24-BLACK",
+          "options": {
+            "Size": "24oz",
+            "Color": "Black"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_129",
+          "sku": "BOTTLE-24-WHITE",
+          "options": {
+            "Size": "24oz",
+            "Color": "White"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_130",
+          "sku": "BOTTLE-24-FOREST",
+          "options": {
+            "Size": "24oz",
+            "Color": "Forest"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_131",
+          "sku": "BOTTLE-32-BLACK",
+          "options": {
+            "Size": "32oz",
+            "Color": "Black"
+          },
+          "stock": 5,
+          "priceOverride": 40,
+          "enabled": true
+        },
+        {
+          "id": "var_132",
+          "sku": "BOTTLE-32-WHITE",
+          "options": {
+            "Size": "32oz",
+            "Color": "White"
+          },
+          "stock": 4,
+          "priceOverride": 40,
+          "enabled": true
+        },
+        {
+          "id": "var_133",
+          "sku": "BOTTLE-32-FOREST",
+          "options": {
+            "Size": "32oz",
+            "Color": "Forest"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "prod_21",
+      "title": "Trail Running Shoes",
+      "description": "Aggressive lugged outsole, rock plate, and drainage ports for technical trail running in any conditions.",
+      "category": "Footwear",
+      "basePrice": 115,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_32",
+          "name": "Size",
+          "values": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "id": "vt_33",
+          "name": "Color",
+          "values": [
+            "Orange / Black",
+            "Blue / Grey"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_134",
+          "sku": "TRAIL-7-ORANGE",
+          "options": {
+            "Size": "7",
+            "Color": "Orange / Black"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_135",
+          "sku": "TRAIL-7-BLUE",
+          "options": {
+            "Size": "7",
+            "Color": "Blue / Grey"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_136",
+          "sku": "TRAIL-8-ORANGE",
+          "options": {
+            "Size": "8",
+            "Color": "Orange / Black"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_137",
+          "sku": "TRAIL-8-BLUE",
+          "options": {
+            "Size": "8",
+            "Color": "Blue / Grey"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_138",
+          "sku": "TRAIL-9-ORANGE",
+          "options": {
+            "Size": "9",
+            "Color": "Orange / Black"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_139",
+          "sku": "TRAIL-9-BLUE",
+          "options": {
+            "Size": "9",
+            "Color": "Blue / Grey"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_140",
+          "sku": "TRAIL-10-ORANGE",
+          "options": {
+            "Size": "10",
+            "Color": "Orange / Black"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_141",
+          "sku": "TRAIL-10-BLUE",
+          "options": {
+            "Size": "10",
+            "Color": "Blue / Grey"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        },
+        {
+          "id": "var_142",
+          "sku": "TRAIL-11-ORANGE",
+          "options": {
+            "Size": "11",
+            "Color": "Orange / Black"
+          },
+          "stock": 2,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_143",
+          "sku": "TRAIL-11-BLUE",
+          "options": {
+            "Size": "11",
+            "Color": "Blue / Grey"
+          },
+          "stock": 1,
+          "priceOverride": 120,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_22",
+      "title": "Chelsea Boots",
+      "description": "Leather Chelsea boots with elastic side panels, pull tab, and a stacked heel. Smart-casual done right.",
+      "category": "Footwear",
+      "basePrice": 135,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_34",
+          "name": "Size",
+          "values": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "id": "vt_35",
+          "name": "Color",
+          "values": [
+            "Black",
+            "Tan"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_144",
+          "sku": "CHELSEA-7-BLACK",
+          "options": {
+            "Size": "7",
+            "Color": "Black"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_145",
+          "sku": "CHELSEA-7-TAN",
+          "options": {
+            "Size": "7",
+            "Color": "Tan"
+          },
+          "stock": 2,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_146",
+          "sku": "CHELSEA-8-BLACK",
+          "options": {
+            "Size": "8",
+            "Color": "Black"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_147",
+          "sku": "CHELSEA-8-TAN",
+          "options": {
+            "Size": "8",
+            "Color": "Tan"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_148",
+          "sku": "CHELSEA-9-BLACK",
+          "options": {
+            "Size": "9",
+            "Color": "Black"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_149",
+          "sku": "CHELSEA-9-TAN",
+          "options": {
+            "Size": "9",
+            "Color": "Tan"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_150",
+          "sku": "CHELSEA-10-BLACK",
+          "options": {
+            "Size": "10",
+            "Color": "Black"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_151",
+          "sku": "CHELSEA-10-TAN",
+          "options": {
+            "Size": "10",
+            "Color": "Tan"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_152",
+          "sku": "CHELSEA-11-BLACK",
+          "options": {
+            "Size": "11",
+            "Color": "Black"
+          },
+          "stock": 2,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_153",
+          "sku": "CHELSEA-11-TAN",
+          "options": {
+            "Size": "11",
+            "Color": "Tan"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "prod_23",
+      "title": "Board Shorts",
+      "description": "Quick-dry recycled polyester board shorts with a 4-way stretch, mesh lining, and zip back pocket.",
+      "category": "Clothing",
+      "basePrice": 38,
+      "status": "active",
+      "images": [
+        "https://res.cloudinary.com/dwl1sojec/image/upload/v1778572043/osjvxvznrm4noawttynu.png"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_36",
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "id": "vt_37",
+          "name": "Color",
+          "values": [
+            "Ocean Blue",
+            "Black",
+            "Tropical"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_154",
+          "sku": "BOARD-S-OCEAN",
+          "options": {
+            "Size": "S",
+            "Color": "Ocean Blue"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_155",
+          "sku": "BOARD-S-BLACK",
+          "options": {
+            "Size": "S",
+            "Color": "Black"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_156",
+          "sku": "BOARD-S-TROPICAL",
+          "options": {
+            "Size": "S",
+            "Color": "Tropical"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_157",
+          "sku": "BOARD-M-OCEAN",
+          "options": {
+            "Size": "M",
+            "Color": "Ocean Blue"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_158",
+          "sku": "BOARD-M-BLACK",
+          "options": {
+            "Size": "M",
+            "Color": "Black"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_159",
+          "sku": "BOARD-M-TROPICAL",
+          "options": {
+            "Size": "M",
+            "Color": "Tropical"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_160",
+          "sku": "BOARD-L-OCEAN",
+          "options": {
+            "Size": "L",
+            "Color": "Ocean Blue"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_161",
+          "sku": "BOARD-L-BLACK",
+          "options": {
+            "Size": "L",
+            "Color": "Black"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_162",
+          "sku": "BOARD-L-TROPICAL",
+          "options": {
+            "Size": "L",
+            "Color": "Tropical"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        },
+        {
+          "id": "var_163",
+          "sku": "BOARD-XL-OCEAN",
+          "options": {
+            "Size": "XL",
+            "Color": "Ocean Blue"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_164",
+          "sku": "BOARD-XL-BLACK",
+          "options": {
+            "Size": "XL",
+            "Color": "Black"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_165",
+          "sku": "BOARD-XL-TROPICAL",
+          "options": {
+            "Size": "XL",
+            "Color": "Tropical"
+          },
+          "stock": 2,
+          "priceOverride": 42,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_24",
+      "title": "Ceramic Coffee Mug",
+      "description": "Hand-thrown 12oz ceramic mug. Microwave and dishwasher safe. Each one is slightly unique.",
+      "category": "Home",
+      "basePrice": 18,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600&q=80"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_38",
+          "name": "Style",
+          "values": [
+            "Classic White",
+            "Matte Black",
+            "Speckled Grey"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_166",
+          "sku": "MUG-WHITE",
+          "options": {
+            "Style": "Classic White"
+          },
+          "stock": 30,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_167",
+          "sku": "MUG-BLACK",
+          "options": {
+            "Style": "Matte Black"
+          },
+          "stock": 25,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_168",
+          "sku": "MUG-SPECKLE",
+          "options": {
+            "Style": "Speckled Grey"
+          },
+          "stock": 20,
+          "priceOverride": 22,
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "cart": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
